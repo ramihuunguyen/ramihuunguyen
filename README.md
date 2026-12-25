@@ -14,7 +14,7 @@ Rami always highlights the culture of "gratitude", and appreciate all tremendous
 
 Capture beautiful memories with "Professor Funda Durupinar Babur, Professor Sun-young Whang and Christian Calienes Deza"
 
-<img width="1152" height="2048" alt="image" src="https://github.com/user-attachments/assets/89aea4a9-ec81-4df1-a170-89b5247a1dc9" />
+<img width="300" height="600" alt="image" src="https://github.com/user-attachments/assets/89aea4a9-ec81-4df1-a170-89b5247a1dc9" />
 
 under the hood +  #generativemodels #ai #virtualaiagents #evaluation #computationalscience #human-ai-interaction 
 
