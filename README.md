@@ -10,7 +10,7 @@ With that said, under the hood, with the guidance of all my beloved advisors, I 
 
 I have committed my works weekly to see how I will get there. I hope the next time you come back to my GitHub that you will see my published works where my mission has driven me everyday.
 
-Rami always highlights the culture of "gratitude", and appreciate all tremendous support in the next few years with the guidance of my three beloved advisors from computer science, information technology and assessment to make my mission happen.
+Rami always highlights the culture of "gratitude", and appreciate all tremendous support in the next few years with my three beloved advisors from computer science, information technology and assessment to make my mission happen.
 
 Capture beautiful memories with "Professor Funda Durupinar Babur, Professor Sun-young Whang and Christian Calienes Deza"
 
