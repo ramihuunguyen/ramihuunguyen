@@ -4,9 +4,13 @@ Hello ! I'm Rami Huu Nguyen. Welcome to my GitHub!
 
 <img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/936725e7-c67e-416f-ba03-63b6b129410c" />
 
-Rami is on the way to answer this question: How do we design our educational AI virtual agent in which students interact with chatbots as a collaborative team, encouraging them to develop their calibrated trust and the ability to think critically?
+I have started my GitHub, which only a simple purpose to learn and build new things in different and multiple shades of knowledge. Until one day I have realized that I have one important and Destined mission that I would like to fulfill my mission in next few years. 
 
-With the guidance of my three beloved advisors from computer science, information technology and assessment.
+With that said, under the hood, with the guidance of all my beloved advisors, I am on the way to pioneer a new system, a new class design backed up with real and credible data to help people to think critically, and solve problem creatively in the age of AI.
+
+I have committed my works weekly to see how I will get there. I hope the next time you come back to my GitHub that you will see my published works where my mission has driven me everyday.
+
+Rami always highlights the culture of "gratitude", and appreciate all tremendous support in the next few years with the guidance of my three beloved advisors from computer science, information technology and assessment to make my mission happen.
 
 "Professor Funda Durupinar Babur, Professor Sun-young Whang and Christian Calienes Deza"
 
