@@ -8,7 +8,7 @@ I have started my GitHub, which only a simple purpose to learn and build new thi
 
 With that said, under the hood, with the guidance of all my beloved advisors, I am on the way to pioneer a new system, a new class design backed up with real and credible data to help people to think critically, and solve problem creatively in the age of AI.
 
-I have committed my works weekly to see how I will get there. I hope the next time you come back to my GitHub that you will see my published works where my mission has driven me everyday.
+I have committed my works weekly to see how I will get there. I hope the next time you come back to my GitHub that you will see my published works where my mission has driven me everyday. #10,000 commits more to go.
 
 Rami always highlights the culture of "gratitude", and appreciate all tremendous support in the next few years with my three beloved advisors from computer science, information technology and assessment to make my mission happen.
 
