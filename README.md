@@ -4,7 +4,7 @@ Hello ! I'm Rami Huu Nguyen. Welcome to my GitHub!
 
 <img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/936725e7-c67e-416f-ba03-63b6b129410c" />
 
-I have started my GitHub, which only a simple purpose to learn and build new things in different and multiple shades of knowledge. Until one day I have realized that I have one important and Destined mission that I would like to fulfill my mission in next few years. 
+I have started my GitHub, which only a simple purpose to learn and build new things in different and multiple shades of knowledge. Until one day I have realized that I have one important and destined mission that I would like to fulfill my mission in next few years. 
 
 With that said, under the hood, with the guidance of all my beloved advisors, I am on the way to pioneer a new system, a new class design backed up with real and credible data to help people to think critically, and solve problem creatively in the age of AI.
 
